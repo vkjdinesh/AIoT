@@ -61,8 +61,9 @@ ls /dev/video*
 If your camera is listed (e.g., /dev/video0), it’s ready.
 
 Step 9: Run the Application
-python3 ImageCapture.py
+python3 ImageCap.py
 
 Note:
 Place the camera in a steady position, capture the vehicle’s license plate, 
+
 and the system will automatically extract the plate number and verify whether it’s registered in the database.
